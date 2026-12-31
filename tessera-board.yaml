@@ -1,0 +1,14 @@
+tessera_board: 1
+id: rehearsal
+name: Rehearsal
+model: ESP32-S3-4848S040
+maker: A maker
+version: '0.2'
+file: board.yaml
+works:
+- Picture
+- Touch
+does_not_work:
+- 'Sound: no driver yet'
+not_tested:
+- Standing up
